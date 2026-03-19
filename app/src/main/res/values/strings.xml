@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AA Media Bridge</string>
+    <string name="grant_notification_access">Grant Notification Access</string>
+    <string name="notification_access_granted">Notification access granted</string>
+    <string name="notification_access_required">Notification access required to detect media sessions</string>
+    <string name="bridge_mode">Bridge Mode</string>
+    <string name="mode_auto">Auto (bridge all non-AA apps)</string>
+    <string name="mode_manual">Manual (choose specific apps)</string>
+    <string name="apps_to_bridge">Apps to Bridge</string>
+    <string name="currently_bridging">Currently Bridging</string>
+    <string name="no_active_sessions">No active sessions being bridged</string>
+    <string name="bridge_service_running">AA Media Bridge running</string>
+</resources>
